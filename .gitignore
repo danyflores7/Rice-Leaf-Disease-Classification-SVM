@@ -1,0 +1,20 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Archivos de datos grandes generados por el código
+X.npy
+y.npy
+dataset_balanced_crops/
+*.zip
+
+# Archivos temporales de macOS
+.DS_Store
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
